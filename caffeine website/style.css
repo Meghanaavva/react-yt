@@ -1,0 +1,113 @@
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff7ef;
+}
+
+/* Navbar */
+nav {
+    background: #ff7f50;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a.active,
+nav a:hover {
+    color: #ffe6cc;
+}
+
+
+.hero {
+    background-image: url('https://thumbs.dreamstime.com/b/coffee-background-space-text-85121087.jpg');
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.btn {
+    background: #ff7f50;
+    padding: 12px 22px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #ff926b;
+}
+
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 40px;
+}
+
+.card {
+    width: 250px;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 5px 12px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+.order-form {
+    width: 50%;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 5px 12px rgba(0,0,0,0.1);
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}
+
+.order-form button {
+    width: 100%;
+    padding: 12px;
+    background: #ff7f50;
+    border: none;
+    color: white;
+    font-size: 18px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+.footer-container {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
